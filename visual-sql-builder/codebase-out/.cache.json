@@ -1,0 +1,391 @@
+{
+  "version": 1,
+  "files": {
+    "eslint.config.js": {
+      "mtime": 1776709934983.858,
+      "size": 758,
+      "data": {
+        "id": "eslint.config.js",
+        "dependencies": [
+          "@eslint/js",
+          "globals",
+          "eslint-plugin-react-hooks",
+          "eslint-plugin-react-refresh",
+          "eslint/config"
+        ],
+        "entities": {
+          "classes": [],
+          "functions": [],
+          "methods": [],
+          "docstrings": []
+        }
+      }
+    },
+    "index.html": {
+      "mtime": 1777017723957.9487,
+      "size": 834,
+      "data": {
+        "id": "index.html",
+        "dependencies": [
+          "/src/main.jsx"
+        ],
+        "entities": {
+          "classes": [],
+          "functions": [],
+          "methods": [],
+          "docstrings": []
+        }
+      }
+    },
+    "vite.config.js": {
+      "mtime": 1776710114977.3584,
+      "size": 220,
+      "data": {
+        "id": "vite.config.js",
+        "dependencies": [
+          "vite",
+          "@vitejs/plugin-react",
+          "@tailwindcss/vite"
+        ],
+        "entities": {
+          "classes": [],
+          "functions": [],
+          "methods": [],
+          "docstrings": []
+        }
+      }
+    },
+    "src\\App.jsx": {
+      "mtime": 1776711915188.4622,
+      "size": 2681,
+      "data": {
+        "id": "src\\App.jsx",
+        "dependencies": [
+          "react",
+          "framer-motion",
+          "./components/Sidebar/Sidebar",
+          "./components/Canvas/Canvas",
+          "./components/QueryOutput/QueryOutput",
+          "./components/FilterPanel/FilterPanel",
+          "./components/ResultsTable/ResultsTable",
+          "./store/queryStore"
+        ],
+        "entities": {
+          "classes": [],
+          "functions": [
+            "App"
+          ],
+          "methods": [],
+          "docstrings": []
+        }
+      }
+    },
+    "src\\index.css": {
+      "mtime": 1776710137075.444,
+      "size": 3087,
+      "data": {
+        "id": "src\\index.css",
+        "dependencies": [
+          "tailwindcss",
+          "@xyflow/react/dist/style.css"
+        ],
+        "entities": {
+          "classes": [],
+          "functions": [],
+          "methods": [],
+          "docstrings": []
+        }
+      }
+    },
+    "src\\main.jsx": {
+      "mtime": 1776710399680.83,
+      "size": 229,
+      "data": {
+        "id": "src\\main.jsx",
+        "dependencies": [
+          "react",
+          "react-dom/client",
+          "./index.css",
+          "./App.jsx"
+        ],
+        "entities": {
+          "classes": [],
+          "functions": [],
+          "methods": [],
+          "docstrings": []
+        }
+      }
+    },
+    "src\\data\\mockData.js": {
+      "mtime": 1776845638952.1426,
+      "size": 19285,
+      "data": {
+        "id": "src\\data\\mockData.js",
+        "dependencies": [],
+        "entities": {
+          "classes": [],
+          "functions": [
+            "getMockRows",
+            "simulateQueryResult"
+          ],
+          "methods": [],
+          "docstrings": [
+            "/**\n * Get mock rows for a table by ID.\n * Also checks custom mock data from the store.\n */",
+            "/**\n * Simulate a query result.\n */"
+          ]
+        }
+      }
+    },
+    "src\\data\\schema.js": {
+      "mtime": 1776845402370.441,
+      "size": 16322,
+      "data": {
+        "id": "src\\data\\schema.js",
+        "dependencies": [],
+        "entities": {
+          "classes": [],
+          "functions": [
+            "getAllSchemas",
+            "getTablesForSchema"
+          ],
+          "methods": [],
+          "docstrings": [
+            "/**\n * Get all schemas (built-in + custom).\n * Accepts customSchemas from the store.\n */",
+            "/**\n * Helper to get tables for a given schema key.\n * Accepts optional customSchemas to check custom schemas too.\n */"
+          ]
+        }
+      }
+    },
+    "src\\store\\queryStore.js": {
+      "mtime": 1776845342510.6626,
+      "size": 12165,
+      "data": {
+        "id": "src\\store\\queryStore.js",
+        "dependencies": [
+          "zustand",
+          "@xyflow/react",
+          "../data/schema"
+        ],
+        "entities": {
+          "classes": [],
+          "functions": [
+            "loadCustomSchemas",
+            "saveCustomSchemas",
+            "loadCustomMockData",
+            "saveCustomMockData"
+          ],
+          "methods": [],
+          "docstrings": []
+        }
+      }
+    },
+    "src\\utils\\sqlGenerator.js": {
+      "mtime": 1776845445988.244,
+      "size": 7578,
+      "data": {
+        "id": "src\\utils\\sqlGenerator.js",
+        "dependencies": [
+          "../data/schema"
+        ],
+        "entities": {
+          "classes": [],
+          "functions": [
+            "generateSQL",
+            "parseHandleColumn",
+            "escapeSQL"
+          ],
+          "methods": [],
+          "docstrings": [
+            "/**\n * Generates a SQL query from the visual query builder state.\n */"
+          ]
+        }
+      }
+    },
+    "src\\components\\Canvas\\Canvas.jsx": {
+      "mtime": 1776711849866.5693,
+      "size": 3278,
+      "data": {
+        "id": "src\\components\\Canvas\\Canvas.jsx",
+        "dependencies": [
+          "react",
+          "@xyflow/react",
+          "../../store/queryStore",
+          "../Nodes/TableNode",
+          "../Edges/JoinEdge"
+        ],
+        "entities": {
+          "classes": [],
+          "functions": [
+            "Canvas"
+          ],
+          "methods": [],
+          "docstrings": []
+        }
+      }
+    },
+    "src\\components\\Edges\\JoinEdge.jsx": {
+      "mtime": 1776711682132.4617,
+      "size": 5633,
+      "data": {
+        "id": "src\\components\\Edges\\JoinEdge.jsx",
+        "dependencies": [
+          "react",
+          "@xyflow/react",
+          "framer-motion",
+          "../../store/queryStore"
+        ],
+        "entities": {
+          "classes": [],
+          "functions": [
+            "JoinEdge",
+            "handleClickOutside"
+          ],
+          "methods": [],
+          "docstrings": []
+        }
+      }
+    },
+    "src\\components\\FilterPanel\\FilterPanel.jsx": {
+      "mtime": 1776845845934.649,
+      "size": 22402,
+      "data": {
+        "id": "src\\components\\FilterPanel\\FilterPanel.jsx",
+        "dependencies": [
+          "react",
+          "framer-motion",
+          "../../data/schema",
+          "../../store/queryStore"
+        ],
+        "entities": {
+          "classes": [],
+          "functions": [
+            "FilterPanel",
+            "getColumnsForTable",
+            "isGroupByActive"
+          ],
+          "methods": [],
+          "docstrings": []
+        }
+      }
+    },
+    "src\\components\\Nodes\\TableNode.jsx": {
+      "mtime": 1776710261545.1975,
+      "size": 5818,
+      "data": {
+        "id": "src\\components\\Nodes\\TableNode.jsx",
+        "dependencies": [
+          "react",
+          "@xyflow/react",
+          "framer-motion",
+          "../../store/queryStore"
+        ],
+        "entities": {
+          "classes": [],
+          "functions": [],
+          "methods": [],
+          "docstrings": []
+        }
+      }
+    },
+    "src\\components\\QueryOutput\\QueryOutput.jsx": {
+      "mtime": 1776845861079.997,
+      "size": 7463,
+      "data": {
+        "id": "src\\components\\QueryOutput\\QueryOutput.jsx",
+        "dependencies": [
+          "react",
+          "framer-motion",
+          "../../store/queryStore",
+          "../../utils/sqlGenerator"
+        ],
+        "entities": {
+          "classes": [],
+          "functions": [
+            "highlightSQL",
+            "escapeHtml",
+            "QueryOutput",
+            "handleCopy"
+          ],
+          "methods": [],
+          "docstrings": []
+        }
+      }
+    },
+    "src\\components\\SchemaManager\\SchemaManager.jsx": {
+      "mtime": 1776845728126.723,
+      "size": 23964,
+      "data": {
+        "id": "src\\components\\SchemaManager\\SchemaManager.jsx",
+        "dependencies": [
+          "react",
+          "framer-motion",
+          "../../store/queryStore"
+        ],
+        "entities": {
+          "classes": [],
+          "functions": [
+            "SchemaManager",
+            "resetCreateDb",
+            "resetCreateTable",
+            "handleCreateDb",
+            "handleCreateTable",
+            "addColumn",
+            "updateColumn",
+            "removeColumn",
+            "openAddData",
+            "handleSaveMockData",
+            "addMockRow"
+          ],
+          "methods": [],
+          "docstrings": []
+        }
+      }
+    },
+    "src\\components\\ResultsTable\\ResultsTable.jsx": {
+      "mtime": 1776845872601.239,
+      "size": 6378,
+      "data": {
+        "id": "src\\components\\ResultsTable\\ResultsTable.jsx",
+        "dependencies": [
+          "react",
+          "framer-motion",
+          "../../store/queryStore",
+          "../../data/mockData",
+          "../../data/schema"
+        ],
+        "entities": {
+          "classes": [],
+          "functions": [
+            "ResultsTable"
+          ],
+          "methods": [],
+          "docstrings": []
+        }
+      }
+    },
+    "src\\components\\Sidebar\\Sidebar.jsx": {
+      "mtime": 1776845774603.7688,
+      "size": 11690,
+      "data": {
+        "id": "src\\components\\Sidebar\\Sidebar.jsx",
+        "dependencies": [
+          "react",
+          "framer-motion",
+          "../../data/schema",
+          "../../store/queryStore",
+          "../SchemaManager/SchemaManager"
+        ],
+        "entities": {
+          "classes": [],
+          "functions": [
+            "Sidebar",
+            "onDragStart",
+            "handleDoubleClick"
+          ],
+          "methods": [],
+          "docstrings": []
+        }
+      }
+    }
+  }
+}
