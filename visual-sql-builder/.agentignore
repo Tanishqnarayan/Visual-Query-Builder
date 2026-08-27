@@ -1,0 +1,49 @@
+# codebase-vis ignore file
+# Add paths below to exclude from parsing
+
+# --- Non-code files ---
+*.txt
+*.md
+*.json
+*.yaml
+*.yml
+*.toml
+*.cfg
+*.ini
+*.log
+*.csv
+*.svg
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.ico
+*.woff
+*.woff2
+*.eot
+*.ttf
+*.otf
+*.pdf
+
+# --- Config / planning directories ---
+.agents/
+.opencode/
+.agentignore
+
+# --- Version control ---
+.git/
+
+# --- Output ---
+codebase-out/
+
+# --- Environment ---
+.env
+.env.local
+.env.*.local
+
+# --- react project ---
+node_modules/
+dist/
+build/
+
+# --- Add your custom patterns below ---
