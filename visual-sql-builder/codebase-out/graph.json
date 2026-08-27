@@ -1,0 +1,1596 @@
+{
+  "options": {
+    "type": "mixed",
+    "multi": true,
+    "allowSelfLoops": true
+  },
+  "attributes": {},
+  "nodes": [
+    {
+      "key": "eslint.config.js",
+      "attributes": {
+        "dependencies": [
+          "@eslint/js",
+          "globals",
+          "eslint-plugin-react-hooks",
+          "eslint-plugin-react-refresh",
+          "eslint/config"
+        ],
+        "x": 83.71767938028954,
+        "y": 40.70672459550361,
+        "size": 5,
+        "label": "eslint.config.js",
+        "community": ". #1",
+        "color": "#4E79A7",
+        "language": "JavaScript",
+        "semantic_summary": "**Semantic Summary**  \nThe cluster consists of a single ESLint configuration file that establishes the linting environment for a JavaScript/React codebase. It pulls in core ESLint functionality, defines global variables, and activates React‑specific plugins (hooks and fast‑refresh) to enforce coding standards and catch common errors during development.\n\n**File Roles**  \n\n| File | Role (based on AST & graph edges) |\n|------|-----------------------------------|\n| **eslint.config.js** | • Acts as the entry point for ESLint’s configuration system (`eslint/config`). <br>• Imports core ESLint utilities (`@eslint/js`). <br>• Declares project‑wide global identifiers (`globals`). <br>• Enables the **react‑hooks** plugin to enforce proper hook usage. <br>• Enables the **react‑refresh** plugin to support React Fast Refresh linting. <br>• No classes, functions, or docstrings are defined directly; the file’s purpose is purely declarative, wiring together the mentioned modules to shape the linting ruleset."
+      }
+    },
+    {
+      "key": "index.html",
+      "attributes": {
+        "dependencies": [
+          "/src/main.jsx"
+        ],
+        "x": 21.67632026124462,
+        "y": 59.54742167242853,
+        "size": 5,
+        "label": "index.html",
+        "community": ". #2",
+        "color": "#F28E2B",
+        "language": "HTML",
+        "semantic_summary": "**Semantic Summary**  \nThe cluster represents the entry point of a web‑based UI. The `index.html` file supplies the static HTML shell and points to the primary application script (`src/main.jsx`), which is where the interactive logic lives. Together they bootstrap a client‑side application—most likely a React (or similar JSX‑based) front‑end.\n\n**File Roles**\n\n| File | Role (derived from AST data) |\n|------|------------------------------|\n| **index.html** | Static HTML document that serves as the landing page. It contains no classes, functions, or docstrings (pure markup) and has a directed edge to `src/main.jsx`, indicating that it loads or references that script to start the application. |\n| **src/main.jsx** (referenced) | Not shown in the payload, but the edge from `index.html` implies it is the main JSX entry module—responsible for rendering the UI, initializing the framework, and handling client‑side behavior. |\n\n*The cluster therefore functions as the minimal scaffolding that launches the client‑side code from an HTML entry point.*"
+      }
+    },
+    {
+      "key": "vite.config.js",
+      "attributes": {
+        "dependencies": [
+          "vite",
+          "@vitejs/plugin-react",
+          "@tailwindcss/vite"
+        ],
+        "x": 12.733144293753274,
+        "y": 82.75827668623934,
+        "size": 5,
+        "label": "vite.config.js",
+        "community": ". #3",
+        "color": "#E15759",
+        "language": "JavaScript",
+        "semantic_summary": "**Semantic Summary**  \nThe cluster consists of a single configuration file that sets up the Vite build tool for a React project with Tailwind CSS styling. It wires together Vite itself and two essential plugins—one for React JSX/TSX handling and one for integrating Tailwind’s utility‑first CSS pipeline—so that the development server and production builds understand both React components and Tailwind styles.\n\n**File Roles**  \n\n| File | Role (based on AST & graph) |\n|------|-----------------------------|\n| `vite.config.js` | Entry‑point configuration for Vite. It does not declare its own classes or functions; instead, it references three external modules: <br>• **vite** – the core bundler/runtime. <br>• **@vitejs/plugin-react** – adds React‑specific handling (JSX/TSX, Fast Refresh). <br>• **@tailwindcss/vite** – injects Tailwind CSS processing into the Vite pipeline. The file’s purpose is to export a configuration object that enables these plugins, thereby orchestrating the build and dev environment for a React + Tailwind project."
+      }
+    },
+    {
+      "key": "src\\App.jsx",
+      "attributes": {
+        "dependencies": [
+          "react",
+          "framer-motion",
+          "./components/Sidebar/Sidebar",
+          "./components/Canvas/Canvas",
+          "./components/QueryOutput/QueryOutput",
+          "./components/FilterPanel/FilterPanel",
+          "./components/ResultsTable/ResultsTable",
+          "./store/queryStore"
+        ],
+        "x": 27.905913638221026,
+        "y": 39.96366201368041,
+        "size": 5,
+        "label": "App.jsx",
+        "community": "src",
+        "color": "#76B7B2",
+        "language": "JavaScript",
+        "semantic_summary": "**Semantic summary**  \nThe cluster is the entry point of a small React front‑end application. `main.jsx` boots the React runtime, injects global styles, and renders the top‑level `App` component. `App.jsx` defines the root UI component and brings in **Framer Motion** for animated elements. Global styling is supplied by **Tailwind CSS** and the stylesheet from **@xyflow/react**, suggesting the UI may include a flow‑graph visualisation.\n\n**File‑level roles**\n\n| File | Purpose (derived from AST) |\n|------|----------------------------|\n| **src\\App.jsx** | Exports a single functional component `App`. Its imports (`react`, `framer-motion`) indicate it builds the main UI and uses Framer Motion for animation. |\n| **src\\index.css** | Pure stylesheet entry. Its imports (`tailwindcss`, `@xyflow/react/dist/style.css`) provide utility‑first CSS (Tailwind) and default styles for the XYFlow graph library. |\n| **src\\main.jsx** | Application bootstrap: imports `react` and `react-dom/client` to create the root React rendering context, pulls in the global stylesheet (`src\\index.css`), and mounts the `App` component (`src\\App.jsx`). |\n\nTogether, these files constitute a minimal React app scaffold that renders an animated, possibly graph‑oriented UI styled with Tailwind."
+      }
+    },
+    {
+      "key": "src\\App.jsx::App",
+      "attributes": {
+        "label": "App",
+        "kind": "function",
+        "x": 52.367897666634114,
+        "y": 47.90015941815654,
+        "size": 3,
+        "community": "src",
+        "color": "#6a2d6a"
+      }
+    },
+    {
+      "key": "src\\index.css",
+      "attributes": {
+        "dependencies": [
+          "tailwindcss",
+          "@xyflow/react/dist/style.css"
+        ],
+        "x": 73.52041307133467,
+        "y": 69.51194365296098,
+        "size": 5,
+        "label": "index.css",
+        "community": "src",
+        "color": "#76B7B2",
+        "language": "CSS",
+        "semantic_summary": "**Semantic summary**  \nThe cluster is the entry point of a small React front‑end application. `main.jsx` boots the React runtime, injects global styles, and renders the top‑level `App` component. `App.jsx` defines the root UI component and brings in **Framer Motion** for animated elements. Global styling is supplied by **Tailwind CSS** and the stylesheet from **@xyflow/react**, suggesting the UI may include a flow‑graph visualisation.\n\n**File‑level roles**\n\n| File | Purpose (derived from AST) |\n|------|----------------------------|\n| **src\\App.jsx** | Exports a single functional component `App`. Its imports (`react`, `framer-motion`) indicate it builds the main UI and uses Framer Motion for animation. |\n| **src\\index.css** | Pure stylesheet entry. Its imports (`tailwindcss`, `@xyflow/react/dist/style.css`) provide utility‑first CSS (Tailwind) and default styles for the XYFlow graph library. |\n| **src\\main.jsx** | Application bootstrap: imports `react` and `react-dom/client` to create the root React rendering context, pulls in the global stylesheet (`src\\index.css`), and mounts the `App` component (`src\\App.jsx`). |\n\nTogether, these files constitute a minimal React app scaffold that renders an animated, possibly graph‑oriented UI styled with Tailwind."
+      }
+    },
+    {
+      "key": "src\\main.jsx",
+      "attributes": {
+        "dependencies": [
+          "react",
+          "react-dom/client",
+          "./index.css",
+          "./App.jsx"
+        ],
+        "x": 70.8059158420538,
+        "y": 51.29503644433334,
+        "size": 5,
+        "label": "main.jsx",
+        "community": "src",
+        "color": "#76B7B2",
+        "language": "JavaScript",
+        "semantic_summary": "**Semantic summary**  \nThe cluster is the entry point of a small React front‑end application. `main.jsx` boots the React runtime, injects global styles, and renders the top‑level `App` component. `App.jsx` defines the root UI component and brings in **Framer Motion** for animated elements. Global styling is supplied by **Tailwind CSS** and the stylesheet from **@xyflow/react**, suggesting the UI may include a flow‑graph visualisation.\n\n**File‑level roles**\n\n| File | Purpose (derived from AST) |\n|------|----------------------------|\n| **src\\App.jsx** | Exports a single functional component `App`. Its imports (`react`, `framer-motion`) indicate it builds the main UI and uses Framer Motion for animation. |\n| **src\\index.css** | Pure stylesheet entry. Its imports (`tailwindcss`, `@xyflow/react/dist/style.css`) provide utility‑first CSS (Tailwind) and default styles for the XYFlow graph library. |\n| **src\\main.jsx** | Application bootstrap: imports `react` and `react-dom/client` to create the root React rendering context, pulls in the global stylesheet (`src\\index.css`), and mounts the `App` component (`src\\App.jsx`). |\n\nTogether, these files constitute a minimal React app scaffold that renders an animated, possibly graph‑oriented UI styled with Tailwind."
+      }
+    },
+    {
+      "key": "src\\data\\mockData.js",
+      "attributes": {
+        "dependencies": [],
+        "docstrings": [
+          "/**\n * Get mock rows for a table by ID.\n * Also checks custom mock data from the store.\n */",
+          "/**\n * Simulate a query result.\n */"
+        ],
+        "x": 54.549547923379414,
+        "y": 59.03365164220919,
+        "size": 5,
+        "label": "mockData.js",
+        "community": "src\\data #1",
+        "color": "#59A14F",
+        "language": "JavaScript",
+        "semantic_summary": "**Semantic summary**  \nThe cluster supplies lightweight utilities for generating and serving mock database data. It lets the rest of the application retrieve a set of rows for a given table identifier—falling back to or merging custom mock entries stored elsewhere—and can fabricate a full query‑result object that mimics the shape of a real database response. This enables UI components, tests, or development builds to operate without a live backend.\n\n**File roles**\n\n| File | Purpose (based on AST) |\n|------|------------------------|\n| `src\\data\\mockData.js` | Contains two pure functions: <br>• **`getMockRows`** – returns mock rows for a specific table ID, checking a central store for any user‑provided overrides. <br>• **`simulateQueryResult`** – builds a mock query result object (e.g., rows, metadata) that imitates the format returned by the real query engine. No classes are defined, and the file does not depend on other modules within this cluster."
+      }
+    },
+    {
+      "key": "src\\data\\mockData.js::getMockRows",
+      "attributes": {
+        "label": "getMockRows",
+        "kind": "function",
+        "x": 36.55716483841091,
+        "y": 98.98288509927553,
+        "size": 3,
+        "community": "src\\data #1",
+        "color": "#6a2d6a"
+      }
+    },
+    {
+      "key": "src\\data\\mockData.js::simulateQueryResult",
+      "attributes": {
+        "label": "simulateQueryResult",
+        "kind": "function",
+        "x": 26.958380916101543,
+        "y": 36.115275513066294,
+        "size": 3,
+        "community": "src\\data #1",
+        "color": "#6a2d6a"
+      }
+    },
+    {
+      "key": "src\\data\\schema.js",
+      "attributes": {
+        "dependencies": [],
+        "docstrings": [
+          "/**\n * Get all schemas (built-in + custom).\n * Accepts customSchemas from the store.\n */",
+          "/**\n * Helper to get tables for a given schema key.\n * Accepts optional customSchemas to check custom schemas too.\n */"
+        ],
+        "x": 13.271429788151224,
+        "y": 45.10638783499659,
+        "size": 5,
+        "label": "schema.js",
+        "community": "src\\data #2",
+        "color": "#EDC948",
+        "language": "JavaScript",
+        "semantic_summary": "**Semantic Summary**  \nThe cluster provides utilities for working with database‑like schemas. It exposes two pure functions that enumerate all available schemas (including any user‑defined ones) and retrieve the list of tables belonging to a specific schema key, optionally considering custom schemas as well.\n\n**File Roles**  \n\n| File | Purpose |\n|------|---------|\n| `src\\data\\schema.js` | Implements schema‑lookup helpers: <br>• `getAllSchemas` – aggregates built‑in schemas with any custom schemas supplied from the application store. <br>• `getTablesForSchema` – returns the tables defined for a given schema identifier, also checking custom schemas when provided. No other classes or dependencies are declared in this file. |\n"
+      }
+    },
+    {
+      "key": "src\\data\\schema.js::getAllSchemas",
+      "attributes": {
+        "label": "getAllSchemas",
+        "kind": "function",
+        "x": 75.53927394915127,
+        "y": 42.974184272010326,
+        "size": 3,
+        "community": "src\\data #2",
+        "color": "#6a2d6a"
+      }
+    },
+    {
+      "key": "src\\data\\schema.js::getTablesForSchema",
+      "attributes": {
+        "label": "getTablesForSchema",
+        "kind": "function",
+        "x": 74.69196395624286,
+        "y": 64.84915573206376,
+        "size": 3,
+        "community": "src\\data #2",
+        "color": "#6a2d6a"
+      }
+    },
+    {
+      "key": "src\\store\\queryStore.js",
+      "attributes": {
+        "dependencies": [
+          "zustand",
+          "@xyflow/react",
+          "../data/schema"
+        ],
+        "x": 31.630841353797422,
+        "y": 11.116682484688134,
+        "size": 6,
+        "label": "queryStore.js",
+        "community": "src\\store",
+        "color": "#B07AA1",
+        "language": "JavaScript",
+        "semantic_summary": "**Semantic summary**  \nThe cluster implements a small state‑management slice that holds and persists user‑defined query artefacts – schema definitions and mock response data. It uses **Zustand** as the underlying store and is wired to the **@xyflow/react** graph library, suggesting that the stored data drives or reflects a visual flow diagram (e.g., a query builder).\n\n**File roles**\n\n| File | Purpose (based on AST) |\n|------|------------------------|\n| `src\\store\\queryStore.js` | Defines a Zustand store that exposes four utility functions: <br>• `loadCustomSchemas` – reads previously saved schema definitions. <br>• `saveCustomSchemas` – writes updated schema definitions. <br>• `loadCustomMockData` – retrieves saved mock response payloads. <br>• `saveCustomMockData` – persists edited mock data. <br>These functions likely interact with local storage or a backend and keep the UI (via @xyflow/react) in sync with the persisted query configuration. |\n| (no other files) | – |\n\nThe cluster therefore provides a persistent, reactive data layer for custom query schemas and mock data, enabling a graph‑based UI to edit and visualize those queries."
+      }
+    },
+    {
+      "key": "src\\store\\queryStore.js::loadCustomSchemas",
+      "attributes": {
+        "label": "loadCustomSchemas",
+        "kind": "function",
+        "x": 98.20372722644379,
+        "y": 23.756144743497543,
+        "size": 3,
+        "community": "src\\store",
+        "color": "#6a2d6a"
+      }
+    },
+    {
+      "key": "src\\store\\queryStore.js::saveCustomSchemas",
+      "attributes": {
+        "label": "saveCustomSchemas",
+        "kind": "function",
+        "x": 59.66636384992632,
+        "y": 59.35194732712111,
+        "size": 3,
+        "community": "src\\store",
+        "color": "#6a2d6a"
+      }
+    },
+    {
+      "key": "src\\store\\queryStore.js::loadCustomMockData",
+      "attributes": {
+        "label": "loadCustomMockData",
+        "kind": "function",
+        "x": 97.36293509810473,
+        "y": 99.23759180879865,
+        "size": 3,
+        "community": "src\\store",
+        "color": "#6a2d6a"
+      }
+    },
+    {
+      "key": "src\\store\\queryStore.js::saveCustomMockData",
+      "attributes": {
+        "label": "saveCustomMockData",
+        "kind": "function",
+        "x": 90.5736312702705,
+        "y": 89.25364006704781,
+        "size": 3,
+        "community": "src\\store",
+        "color": "#6a2d6a"
+      }
+    },
+    {
+      "key": "src\\utils\\sqlGenerator.js",
+      "attributes": {
+        "dependencies": [
+          "../data/schema"
+        ],
+        "docstrings": [
+          "/**\n * Generates a SQL query from the visual query builder state.\n */"
+        ],
+        "x": 15.49111772534786,
+        "y": 89.80432926678795,
+        "size": 5,
+        "label": "sqlGenerator.js",
+        "community": "src\\utils",
+        "color": "#FF9DA7",
+        "language": "JavaScript",
+        "semantic_summary": "**Semantic Summary**  \nThe cluster implements the back‑end logic that translates a visual query‑builder representation into a safe, executable SQL statement. It parses column references, applies proper escaping, and assembles the final query string.\n\n**File Roles**\n\n| File | Purpose (derived from AST) |\n|------|----------------------------|\n| `src\\utils\\sqlGenerator.js` | Utility module exposing three core functions: <br>• **generateSQL** – builds a complete SQL query from the state object produced by the visual query builder. <br>• **parseHandleColumn** – interprets column “handle” identifiers (e.g., table.column or alias) and extracts the necessary metadata for query construction. <br>• **escapeSQL** – sanitizes values and identifiers to prevent injection and ensure syntactically correct SQL. The file’s docstring confirms its responsibility to generate SQL from the builder’s state. No other files are linked in this cluster."
+      }
+    },
+    {
+      "key": "src\\utils\\sqlGenerator.js::generateSQL",
+      "attributes": {
+        "label": "generateSQL",
+        "kind": "function",
+        "x": 41.04016625171617,
+        "y": 22.04124576429227,
+        "size": 3,
+        "community": "src\\utils",
+        "color": "#6a2d6a"
+      }
+    },
+    {
+      "key": "src\\utils\\sqlGenerator.js::parseHandleColumn",
+      "attributes": {
+        "label": "parseHandleColumn",
+        "kind": "function",
+        "x": 94.40444264622258,
+        "y": 56.72752079417497,
+        "size": 3,
+        "community": "src\\utils",
+        "color": "#6a2d6a"
+      }
+    },
+    {
+      "key": "src\\utils\\sqlGenerator.js::escapeSQL",
+      "attributes": {
+        "label": "escapeSQL",
+        "kind": "function",
+        "x": 50.25704951191469,
+        "y": 68.86399545951096,
+        "size": 3,
+        "community": "src\\utils",
+        "color": "#6a2d6a"
+      }
+    },
+    {
+      "key": "src\\components\\Canvas\\Canvas.jsx",
+      "attributes": {
+        "dependencies": [
+          "react",
+          "@xyflow/react",
+          "../../store/queryStore",
+          "../Nodes/TableNode",
+          "../Edges/JoinEdge"
+        ],
+        "x": 62.42800574728555,
+        "y": 55.86685690188112,
+        "size": 5,
+        "label": "Canvas.jsx",
+        "community": "src\\components\\Canvas",
+        "color": "#9C755F",
+        "language": "JavaScript",
+        "semantic_summary": "**Semantic Summary**  \nThe cluster consists of a single React component, **Canvas**, which provides a drawing/graph‑visualisation area in the UI. It leverages the core React library for component lifecycle and rendering, and integrates the **@xyflow/react** package to handle interactive node‑edge diagrams (e.g., flowcharts, network graphs) on that canvas.\n\n**File Roles**\n\n| File | Role |\n|------|------|\n| `src/components/Canvas/Canvas.jsx` | Declares the `Canvas` functional component. It imports React for UI composition and `@xyflow/react` to create and manage the interactive graph canvas (nodes, edges, drag‑and‑drop, zoom, etc.). No additional classes or docstrings are present. |\n"
+      }
+    },
+    {
+      "key": "src\\components\\Canvas\\Canvas.jsx::Canvas",
+      "attributes": {
+        "label": "Canvas",
+        "kind": "function",
+        "x": 1.602424159878868,
+        "y": 88.3124638834461,
+        "size": 3,
+        "community": "src\\components\\Canvas",
+        "color": "#6a2d6a"
+      }
+    },
+    {
+      "key": "src\\components\\Edges\\JoinEdge.jsx",
+      "attributes": {
+        "dependencies": [
+          "react",
+          "@xyflow/react",
+          "framer-motion",
+          "../../store/queryStore"
+        ],
+        "x": 93.58097359637996,
+        "y": 29.728379921200144,
+        "size": 5,
+        "label": "JoinEdge.jsx",
+        "community": "src\\components\\Edges",
+        "color": "#BAB0AC",
+        "language": "JavaScript",
+        "semantic_summary": "**Semantic Summary**  \nThe cluster implements a visual “join edge” component for a diagramming UI built with React Flow. It renders a connection line between nodes, adds animated styling via Framer Motion, and manages user interaction by detecting clicks outside the edge to trigger cleanup or deselection.\n\n**File Roles**\n\n| File | Primary Purpose | Key Elements (from AST) |\n|------|----------------|--------------------------|\n| `src\\components\\Edges\\JoinEdge.jsx` | React component that draws and animates a join‑type edge in a flow graph. | - Exports `JoinEdge` – the main functional component. <br> - Includes `handleClickOutside` – a helper that listens for clicks outside the edge element to handle focus loss or edge removal. <br> - Imports from **react** (core UI), **@xyflow/react** (graph/edge primitives), and **framer-motion** (animation). |\n\nThe component therefore ties together rendering, animation, and interaction logic for a specific edge type within a React‑Flow based diagram."
+      }
+    },
+    {
+      "key": "src\\components\\Edges\\JoinEdge.jsx::JoinEdge",
+      "attributes": {
+        "label": "JoinEdge",
+        "kind": "function",
+        "x": 76.58231740485742,
+        "y": 15.555854876013452,
+        "size": 3,
+        "community": "src\\components\\Edges",
+        "color": "#6a2d6a"
+      }
+    },
+    {
+      "key": "src\\components\\Edges\\JoinEdge.jsx::handleClickOutside",
+      "attributes": {
+        "label": "handleClickOutside",
+        "kind": "function",
+        "x": 69.29957059729249,
+        "y": 99.7478295991544,
+        "size": 3,
+        "community": "src\\components\\Edges",
+        "color": "#6a2d6a"
+      }
+    },
+    {
+      "key": "src\\components\\ResultsTable\\ResultsTable.jsx",
+      "attributes": {
+        "dependencies": [
+          "react",
+          "framer-motion",
+          "../../store/queryStore",
+          "../../data/mockData",
+          "../../data/schema"
+        ],
+        "x": 41.71567135353562,
+        "y": 52.375782445006124,
+        "size": 5,
+        "label": "ResultsTable.jsx",
+        "community": "src\\components\\ResultsTable",
+        "color": "#AF7AA1",
+        "language": "JavaScript",
+        "semantic_summary": "**Cluster Summary**  \nThe cluster consists of a single React component that renders a data‑driven results table and adds motion/animation effects. It is a UI‑presentation module that depends on the core React library for component logic and on Framer Motion for animated transitions.\n\n**File Roles**\n\n| File | Key Export | Purpose | External Dependencies |\n|------|------------|---------|------------------------|\n| `src\\components\\ResultsTable\\ResultsTable.jsx` | `ResultsTable` (function component) | Implements a reusable table UI that displays result rows, likely receiving data via props and handling layout/formatting. | `react` – for JSX, state, and rendering; `framer-motion` – to animate table elements (e.g., entry/exit, hover effects). |\n\nNo additional classes or docstrings are present, indicating a straightforward functional component focused on presentation."
+      }
+    },
+    {
+      "key": "src\\components\\ResultsTable\\ResultsTable.jsx::ResultsTable",
+      "attributes": {
+        "label": "ResultsTable",
+        "kind": "function",
+        "x": 68.0304439254873,
+        "y": 4.429640035146187,
+        "size": 3,
+        "community": "src\\components\\ResultsTable",
+        "color": "#6a2d6a"
+      }
+    },
+    {
+      "key": "src\\components\\QueryOutput\\QueryOutput.jsx",
+      "attributes": {
+        "dependencies": [
+          "react",
+          "framer-motion",
+          "../../store/queryStore",
+          "../../utils/sqlGenerator"
+        ],
+        "x": 28.99500053701418,
+        "y": 44.10524598895006,
+        "size": 6,
+        "label": "QueryOutput.jsx",
+        "community": "src\\components\\QueryOutput",
+        "color": "#86BCB6",
+        "language": "JavaScript",
+        "semantic_summary": "**Semantic Summary**  \nThe cluster implements a React UI component that renders the result of a database query. It formats the query text with SQL syntax highlighting, safely escapes any HTML content, and offers a copy‑to‑clipboard feature. UI animations are handled via Framer Motion.\n\n**File Roles**\n\n| File | Primary Responsibility | Key Functions (as revealed by the AST) |\n|------|------------------------|----------------------------------------|\n| `src\\components\\QueryOutput\\QueryOutput.jsx` | React component that displays and interacts with query output. | `highlightSQL` – parses a SQL string and returns a highlighted (styled) version.<br>`escapeHtml` – sanitizes strings to prevent HTML injection.<br>`QueryOutput` – the main functional component that composes the UI, uses React for rendering and Framer Motion for animated transitions.<br>`handleCopy` – copies the displayed query/result to the clipboard and likely provides user feedback. |\n\n**External Dependencies**  \n- **react** – provides component lifecycle, state, and rendering.  \n- **framer‑motion** – supplies animation primitives used within the component (e.g., fade‑in/out of the output block)."
+      }
+    },
+    {
+      "key": "src\\components\\QueryOutput\\QueryOutput.jsx::highlightSQL",
+      "attributes": {
+        "label": "highlightSQL",
+        "kind": "function",
+        "x": 24.384308082225026,
+        "y": 1.6681738724767858,
+        "size": 3,
+        "community": "src\\components\\QueryOutput",
+        "color": "#6a2d6a"
+      }
+    },
+    {
+      "key": "src\\components\\QueryOutput\\QueryOutput.jsx::escapeHtml",
+      "attributes": {
+        "label": "escapeHtml",
+        "kind": "function",
+        "x": 80.54653653645477,
+        "y": 7.850979195593755,
+        "size": 3,
+        "community": "src\\components\\QueryOutput",
+        "color": "#6a2d6a"
+      }
+    },
+    {
+      "key": "src\\components\\QueryOutput\\QueryOutput.jsx::QueryOutput",
+      "attributes": {
+        "label": "QueryOutput",
+        "kind": "function",
+        "x": 45.17676427725205,
+        "y": 95.7872816610973,
+        "size": 3,
+        "community": "src\\components\\QueryOutput",
+        "color": "#6a2d6a"
+      }
+    },
+    {
+      "key": "src\\components\\QueryOutput\\QueryOutput.jsx::handleCopy",
+      "attributes": {
+        "label": "handleCopy",
+        "kind": "function",
+        "x": 83.35500154424241,
+        "y": 4.813995027207174,
+        "size": 3,
+        "community": "src\\components\\QueryOutput",
+        "color": "#6a2d6a"
+      }
+    },
+    {
+      "key": "src\\components\\SchemaManager\\SchemaManager.jsx",
+      "attributes": {
+        "dependencies": [
+          "react",
+          "framer-motion",
+          "../../store/queryStore"
+        ],
+        "x": 19.488870018764505,
+        "y": 87.51556713777042,
+        "size": 13,
+        "label": "SchemaManager.jsx",
+        "community": "src\\components\\SchemaManager",
+        "color": "#4E79A7",
+        "language": "JavaScript",
+        "semantic_summary": "**Semantic summary**  \nThe `SchemaManager` component is a UI‑driven editor for defining and manipulating a database‑like schema and its mock data. It lets users create databases and tables, add, edit, and delete columns, and populate tables with sample rows. The component relies on React for rendering and state handling, and uses Framer‑Motion to animate UI interactions.\n\n**File role – `src\\components\\SchemaManager\\SchemaManager.jsx`**  \n\n| Function (from AST) | Purpose (brief) |\n|---------------------|-----------------|\n| **SchemaManager** | Main React component that holds the schema state, renders the editor UI, and wires user actions to the helper functions. |\n| **resetCreateDb** | Clears temporary state used while the user is entering a new database name. |\n| **resetCreateTable** | Clears temporary state for a new table definition (e.g., name, columns). |\n| **handleCreateDb** | Commits a newly entered database to the overall schema model. |\n| **handleCreateTable** | Commits a newly defined table (with its columns) to the selected database. |\n| **addColumn** | Adds a new column definition to the current table draft. |\n| **updateColumn** | Modifies an existing column’s attributes (type, name, constraints) within the draft. |\n| **removeColumn** | Deletes a column from the current table draft. |\n| **openAddData** | Opens the UI panel for entering mock data rows for a selected table. |\n| **handleSaveMockData** | Persists the entered mock rows into the table’s data store. |\n| **addMockRow** | Inserts a single mock data row into the temporary mock‑data collection before saving. |\n\n**External dependencies**  \n- **react** – Provides component lifecycle, state (`useState`, `useEffect`), and rendering of the schema editor UI.  \n- **framer-motion** – Supplies animated transitions for dialogs, panels, and interactive elements (e.g., opening/closing the “add data” view).  \n\nOverall, this single file constitutes the interactive schema‑management layer of the application, enabling users to define structural metadata and associated sample data through a React‑based, animated interface."
+      }
+    },
+    {
+      "key": "src\\components\\SchemaManager\\SchemaManager.jsx::SchemaManager",
+      "attributes": {
+        "label": "SchemaManager",
+        "kind": "function",
+        "x": 67.4457846804489,
+        "y": 67.69087174519865,
+        "size": 3,
+        "community": "src\\components\\SchemaManager",
+        "color": "#6a2d6a"
+      }
+    },
+    {
+      "key": "src\\components\\SchemaManager\\SchemaManager.jsx::resetCreateDb",
+      "attributes": {
+        "label": "resetCreateDb",
+        "kind": "function",
+        "x": 82.91582863950018,
+        "y": 13.188235125814462,
+        "size": 3,
+        "community": "src\\components\\SchemaManager",
+        "color": "#6a2d6a"
+      }
+    },
+    {
+      "key": "src\\components\\SchemaManager\\SchemaManager.jsx::resetCreateTable",
+      "attributes": {
+        "label": "resetCreateTable",
+        "kind": "function",
+        "x": 99.65686847570493,
+        "y": 35.64773228106118,
+        "size": 3,
+        "community": "src\\components\\SchemaManager",
+        "color": "#6a2d6a"
+      }
+    },
+    {
+      "key": "src\\components\\SchemaManager\\SchemaManager.jsx::handleCreateDb",
+      "attributes": {
+        "label": "handleCreateDb",
+        "kind": "function",
+        "x": 96.81336076663563,
+        "y": 19.614012476069497,
+        "size": 3,
+        "community": "src\\components\\SchemaManager",
+        "color": "#6a2d6a"
+      }
+    },
+    {
+      "key": "src\\components\\SchemaManager\\SchemaManager.jsx::handleCreateTable",
+      "attributes": {
+        "label": "handleCreateTable",
+        "kind": "function",
+        "x": 81.6585669719695,
+        "y": 53.38396334922806,
+        "size": 3,
+        "community": "src\\components\\SchemaManager",
+        "color": "#6a2d6a"
+      }
+    },
+    {
+      "key": "src\\components\\SchemaManager\\SchemaManager.jsx::addColumn",
+      "attributes": {
+        "label": "addColumn",
+        "kind": "function",
+        "x": 11.726108549654057,
+        "y": 38.034093005111124,
+        "size": 3,
+        "community": "src\\components\\SchemaManager",
+        "color": "#6a2d6a"
+      }
+    },
+    {
+      "key": "src\\components\\SchemaManager\\SchemaManager.jsx::updateColumn",
+      "attributes": {
+        "label": "updateColumn",
+        "kind": "function",
+        "x": 78.27909846056806,
+        "y": 11.202284208988022,
+        "size": 3,
+        "community": "src\\components\\SchemaManager",
+        "color": "#6a2d6a"
+      }
+    },
+    {
+      "key": "src\\components\\SchemaManager\\SchemaManager.jsx::removeColumn",
+      "attributes": {
+        "label": "removeColumn",
+        "kind": "function",
+        "x": 18.800781895759876,
+        "y": 25.991778728563165,
+        "size": 3,
+        "community": "src\\components\\SchemaManager",
+        "color": "#6a2d6a"
+      }
+    },
+    {
+      "key": "src\\components\\SchemaManager\\SchemaManager.jsx::openAddData",
+      "attributes": {
+        "label": "openAddData",
+        "kind": "function",
+        "x": 23.965958503472105,
+        "y": 21.738508737529973,
+        "size": 3,
+        "community": "src\\components\\SchemaManager",
+        "color": "#6a2d6a"
+      }
+    },
+    {
+      "key": "src\\components\\SchemaManager\\SchemaManager.jsx::handleSaveMockData",
+      "attributes": {
+        "label": "handleSaveMockData",
+        "kind": "function",
+        "x": 6.64767157145667,
+        "y": 28.486936460685662,
+        "size": 3,
+        "community": "src\\components\\SchemaManager",
+        "color": "#6a2d6a"
+      }
+    },
+    {
+      "key": "src\\components\\SchemaManager\\SchemaManager.jsx::addMockRow",
+      "attributes": {
+        "label": "addMockRow",
+        "kind": "function",
+        "x": 94.72859703979945,
+        "y": 54.64452735903711,
+        "size": 3,
+        "community": "src\\components\\SchemaManager",
+        "color": "#6a2d6a"
+      }
+    },
+    {
+      "key": "src\\components\\FilterPanel\\FilterPanel.jsx",
+      "attributes": {
+        "dependencies": [
+          "react",
+          "framer-motion",
+          "../../data/schema",
+          "../../store/queryStore"
+        ],
+        "x": 86.36754325042014,
+        "y": 1.355818915661744,
+        "size": 5,
+        "label": "FilterPanel.jsx",
+        "community": "src\\components\\FilterPanel",
+        "color": "#F28E2B",
+        "language": "JavaScript",
+        "semantic_summary": "**Cluster Summary**  \nThe cluster implements a UI widget that lets users configure filtering (and optional grouping) for a data table. It is a React component that leverages *framer‑motion* for animated transitions.\n\n**File: `src\\components\\FilterPanel\\FilterPanel.jsx`**  \n- **`FilterPanel`** – The main React component exported by the file; renders the filter panel UI, wires user interactions to the surrounding application, and applies motion effects via *framer‑motion*.  \n- **`getColumnsForTable`** – Helper that derives the list of column definitions that should be displayed in the target table based on the current filter state.  \n- **`isGroupByActive`** – Utility that checks whether a “group‑by” mode is currently enabled, influencing both the UI (e.g., showing grouping controls) and the column list returned by `getColumnsForTable`.  \n\n**External Dependencies**  \n- **react** – Provides component lifecycle, state handling, and JSX rendering.  \n- **framer-motion** – Supplies animation primitives used to animate the panel’s entrance, exit, or internal state changes.  \n\nOverall, this file encapsulates the presentation and logic needed to let users select filters (and optionally group data) that drive the columns shown in a data table elsewhere in the application."
+      }
+    },
+    {
+      "key": "src\\components\\FilterPanel\\FilterPanel.jsx::FilterPanel",
+      "attributes": {
+        "label": "FilterPanel",
+        "kind": "function",
+        "x": 10.058769938981527,
+        "y": 97.43890630944898,
+        "size": 3,
+        "community": "src\\components\\FilterPanel",
+        "color": "#6a2d6a"
+      }
+    },
+    {
+      "key": "src\\components\\FilterPanel\\FilterPanel.jsx::getColumnsForTable",
+      "attributes": {
+        "label": "getColumnsForTable",
+        "kind": "function",
+        "x": 71.42506048126229,
+        "y": 77.99506820780486,
+        "size": 3,
+        "community": "src\\components\\FilterPanel",
+        "color": "#6a2d6a"
+      }
+    },
+    {
+      "key": "src\\components\\FilterPanel\\FilterPanel.jsx::isGroupByActive",
+      "attributes": {
+        "label": "isGroupByActive",
+        "kind": "function",
+        "x": 38.25914936647129,
+        "y": 19.88665557944754,
+        "size": 3,
+        "community": "src\\components\\FilterPanel",
+        "color": "#6a2d6a"
+      }
+    },
+    {
+      "key": "src\\components\\Sidebar\\Sidebar.jsx",
+      "attributes": {
+        "dependencies": [
+          "react",
+          "framer-motion",
+          "../../data/schema",
+          "../../store/queryStore",
+          "../SchemaManager/SchemaManager"
+        ],
+        "x": 71.42082330813028,
+        "y": 25.439772248277382,
+        "size": 5,
+        "label": "Sidebar.jsx",
+        "community": "src\\components\\Sidebar",
+        "color": "#E15759",
+        "language": "JavaScript",
+        "semantic_summary": "**Semantic summary**  \nThe cluster implements a reusable UI sidebar component built with **React** and animated/interactive via **framer‑motion**. It provides drag‑and‑drop support and a double‑click handler, enabling the sidebar to be moved or to trigger custom actions when the user interacts with it.\n\n**File roles**\n\n| File | Purpose (based on AST) |\n|------|------------------------|\n| `src/components/Sidebar/Sidebar.jsx` | Defines the `Sidebar` React component that renders the sidebar UI. <br> • `onDragStart` – callback attached to drag‑start events, likely initializing a drag operation for the sidebar (e.g., setting dataTransfer or updating state). <br> • `handleDoubleClick` – callback for double‑click events, used to trigger a specific action (e.g., expanding/collapsing or opening a settings panel). <br> The component imports **react** for rendering and **framer‑motion** for animated transitions or gesture handling. |\n"
+      }
+    },
+    {
+      "key": "src\\components\\Sidebar\\Sidebar.jsx::Sidebar",
+      "attributes": {
+        "label": "Sidebar",
+        "kind": "function",
+        "x": 16.745959090023675,
+        "y": 52.624081693845504,
+        "size": 3,
+        "community": "src\\components\\Sidebar",
+        "color": "#6a2d6a"
+      }
+    },
+    {
+      "key": "src\\components\\Sidebar\\Sidebar.jsx::onDragStart",
+      "attributes": {
+        "label": "onDragStart",
+        "kind": "function",
+        "x": 33.25431315621154,
+        "y": 59.19306595434469,
+        "size": 3,
+        "community": "src\\components\\Sidebar",
+        "color": "#6a2d6a"
+      }
+    },
+    {
+      "key": "src\\components\\Sidebar\\Sidebar.jsx::handleDoubleClick",
+      "attributes": {
+        "label": "handleDoubleClick",
+        "kind": "function",
+        "x": 53.307620197029316,
+        "y": 88.7854693786865,
+        "size": 3,
+        "community": "src\\components\\Sidebar",
+        "color": "#6a2d6a"
+      }
+    },
+    {
+      "key": "src\\components\\Nodes\\TableNode.jsx",
+      "attributes": {
+        "dependencies": [
+          "react",
+          "@xyflow/react",
+          "framer-motion",
+          "../../store/queryStore"
+        ],
+        "x": 11.074465112352627,
+        "y": 72.51004309871553,
+        "size": 5,
+        "label": "TableNode.jsx",
+        "community": "src\\components\\Nodes",
+        "color": "#76B7B2",
+        "language": "JavaScript",
+        "semantic_summary": "**Semantic summary**  \nThe cluster provides a single UI component that represents a “table” node inside an interactive graph or flow‑chart. The component is built with React, is wired to the @xyflow/react library (which supplies the node‑graph infrastructure), and uses framer‑motion to animate its appearance or interactions.\n\n**File roles**\n\n| File | Role (based on AST metadata) |\n|------|------------------------------|\n| `src\\components\\Nodes\\TableNode.jsx` | A React component that renders a table‑styled node for an XYFlow diagram. It imports React for rendering, `@xyflow/react` to register the node within the flow canvas, and `framer-motion` to add motion/animation effects. No classes, functions, or docstrings are listed, indicating the component likely consists of a functional component with JSX markup and animation props. |\n"
+      }
+    },
+    {
+      "key": "@eslint/js",
+      "attributes": {
+        "external": true,
+        "label": "@eslint/js",
+        "npm": true,
+        "x": 18.25845890059813,
+        "y": 26.32831132418524,
+        "size": 5,
+        "community": "dependencies",
+        "color": "#2d6a4f"
+      }
+    },
+    {
+      "key": "globals",
+      "attributes": {
+        "external": true,
+        "label": "globals",
+        "npm": true,
+        "x": 48.49653327798818,
+        "y": 30.50815394853489,
+        "size": 5,
+        "community": "dependencies",
+        "color": "#2d6a4f"
+      }
+    },
+    {
+      "key": "eslint-plugin-react-hooks",
+      "attributes": {
+        "external": true,
+        "label": "eslint-plugin-react-hooks",
+        "npm": true,
+        "x": 6.229904191729718,
+        "y": 41.09144401056016,
+        "size": 5,
+        "community": "dependencies",
+        "color": "#2d6a4f"
+      }
+    },
+    {
+      "key": "eslint-plugin-react-refresh",
+      "attributes": {
+        "external": true,
+        "label": "eslint-plugin-react-refresh",
+        "npm": true,
+        "x": 21.104887908606386,
+        "y": 10.819140287047391,
+        "size": 5,
+        "community": "dependencies",
+        "color": "#2d6a4f"
+      }
+    },
+    {
+      "key": "eslint/config",
+      "attributes": {
+        "external": true,
+        "label": "eslint/config",
+        "npm": false,
+        "x": 18.123066602873152,
+        "y": 49.90235912106653,
+        "size": 5,
+        "community": "dependencies",
+        "color": "#2d6a4f"
+      }
+    },
+    {
+      "key": "/src/main.jsx",
+      "attributes": {
+        "external": true,
+        "label": "/src/main.jsx",
+        "npm": false,
+        "x": 54.78342611383332,
+        "y": 71.45195329001585,
+        "size": 5,
+        "community": "dependencies",
+        "color": "#2d6a4f"
+      }
+    },
+    {
+      "key": "vite",
+      "attributes": {
+        "external": true,
+        "label": "vite",
+        "npm": true,
+        "x": 7.730044849078965,
+        "y": 38.378295633627424,
+        "size": 5,
+        "community": "dependencies",
+        "color": "#2d6a4f"
+      }
+    },
+    {
+      "key": "@vitejs/plugin-react",
+      "attributes": {
+        "external": true,
+        "label": "@vitejs/plugin-react",
+        "npm": true,
+        "x": 44.50893402230863,
+        "y": 60.799125112040805,
+        "size": 5,
+        "community": "dependencies",
+        "color": "#2d6a4f"
+      }
+    },
+    {
+      "key": "@tailwindcss/vite",
+      "attributes": {
+        "external": true,
+        "label": "@tailwindcss/vite",
+        "npm": true,
+        "x": 99.16949104273901,
+        "y": 46.3967211887124,
+        "size": 5,
+        "community": "dependencies",
+        "color": "#2d6a4f"
+      }
+    },
+    {
+      "key": "react",
+      "attributes": {
+        "external": true,
+        "label": "react",
+        "npm": true,
+        "x": 97.60045347540176,
+        "y": 18.341632276491428,
+        "size": 10,
+        "community": "dependencies",
+        "color": "#2d6a4f"
+      }
+    },
+    {
+      "key": "framer-motion",
+      "attributes": {
+        "external": true,
+        "label": "framer-motion",
+        "npm": true,
+        "x": 10.944304390284055,
+        "y": 12.784958737566077,
+        "size": 8,
+        "community": "dependencies",
+        "color": "#2d6a4f"
+      }
+    },
+    {
+      "key": "tailwindcss",
+      "attributes": {
+        "external": true,
+        "label": "tailwindcss",
+        "npm": true,
+        "x": 41.49221584793656,
+        "y": 89.00034024080732,
+        "size": 5,
+        "community": "dependencies",
+        "color": "#2d6a4f"
+      }
+    },
+    {
+      "key": "@xyflow/react/dist/style.css",
+      "attributes": {
+        "external": true,
+        "label": "@xyflow/react/dist/style.css",
+        "npm": false,
+        "x": 87.4919454606993,
+        "y": 15.132690713058071,
+        "size": 5,
+        "community": "dependencies",
+        "color": "#2d6a4f"
+      }
+    },
+    {
+      "key": "react-dom/client",
+      "attributes": {
+        "external": true,
+        "label": "react-dom/client",
+        "npm": false,
+        "x": 45.95097959499353,
+        "y": 36.09727693104547,
+        "size": 5,
+        "community": "dependencies",
+        "color": "#2d6a4f"
+      }
+    },
+    {
+      "key": "zustand",
+      "attributes": {
+        "external": true,
+        "label": "zustand",
+        "npm": true,
+        "x": 86.18963907646283,
+        "y": 42.44590906393063,
+        "size": 5,
+        "community": "dependencies",
+        "color": "#2d6a4f"
+      }
+    },
+    {
+      "key": "@xyflow/react",
+      "attributes": {
+        "external": true,
+        "label": "@xyflow/react",
+        "npm": true,
+        "x": 93.39637006996963,
+        "y": 91.44869342762144,
+        "size": 5,
+        "community": "dependencies",
+        "color": "#2d6a4f"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "key": "geid_241_0",
+      "source": "src\\App.jsx",
+      "target": "src\\App.jsx::App",
+      "attributes": {
+        "relation": "contains"
+      }
+    },
+    {
+      "key": "geid_241_1",
+      "source": "src\\data\\mockData.js",
+      "target": "src\\data\\mockData.js::getMockRows",
+      "attributes": {
+        "relation": "contains"
+      }
+    },
+    {
+      "key": "geid_241_2",
+      "source": "src\\data\\mockData.js",
+      "target": "src\\data\\mockData.js::simulateQueryResult",
+      "attributes": {
+        "relation": "contains"
+      }
+    },
+    {
+      "key": "geid_241_3",
+      "source": "src\\data\\schema.js",
+      "target": "src\\data\\schema.js::getAllSchemas",
+      "attributes": {
+        "relation": "contains"
+      }
+    },
+    {
+      "key": "geid_241_4",
+      "source": "src\\data\\schema.js",
+      "target": "src\\data\\schema.js::getTablesForSchema",
+      "attributes": {
+        "relation": "contains"
+      }
+    },
+    {
+      "key": "geid_241_5",
+      "source": "src\\store\\queryStore.js",
+      "target": "src\\store\\queryStore.js::loadCustomSchemas",
+      "attributes": {
+        "relation": "contains"
+      }
+    },
+    {
+      "key": "geid_241_6",
+      "source": "src\\store\\queryStore.js",
+      "target": "src\\store\\queryStore.js::saveCustomSchemas",
+      "attributes": {
+        "relation": "contains"
+      }
+    },
+    {
+      "key": "geid_241_7",
+      "source": "src\\store\\queryStore.js",
+      "target": "src\\store\\queryStore.js::loadCustomMockData",
+      "attributes": {
+        "relation": "contains"
+      }
+    },
+    {
+      "key": "geid_241_8",
+      "source": "src\\store\\queryStore.js",
+      "target": "src\\store\\queryStore.js::saveCustomMockData",
+      "attributes": {
+        "relation": "contains"
+      }
+    },
+    {
+      "key": "geid_241_9",
+      "source": "src\\utils\\sqlGenerator.js",
+      "target": "src\\utils\\sqlGenerator.js::generateSQL",
+      "attributes": {
+        "relation": "contains"
+      }
+    },
+    {
+      "key": "geid_241_10",
+      "source": "src\\utils\\sqlGenerator.js",
+      "target": "src\\utils\\sqlGenerator.js::parseHandleColumn",
+      "attributes": {
+        "relation": "contains"
+      }
+    },
+    {
+      "key": "geid_241_11",
+      "source": "src\\utils\\sqlGenerator.js",
+      "target": "src\\utils\\sqlGenerator.js::escapeSQL",
+      "attributes": {
+        "relation": "contains"
+      }
+    },
+    {
+      "key": "geid_241_12",
+      "source": "src\\components\\Canvas\\Canvas.jsx",
+      "target": "src\\components\\Canvas\\Canvas.jsx::Canvas",
+      "attributes": {
+        "relation": "contains"
+      }
+    },
+    {
+      "key": "geid_241_13",
+      "source": "src\\components\\Edges\\JoinEdge.jsx",
+      "target": "src\\components\\Edges\\JoinEdge.jsx::JoinEdge",
+      "attributes": {
+        "relation": "contains"
+      }
+    },
+    {
+      "key": "geid_241_14",
+      "source": "src\\components\\Edges\\JoinEdge.jsx",
+      "target": "src\\components\\Edges\\JoinEdge.jsx::handleClickOutside",
+      "attributes": {
+        "relation": "contains"
+      }
+    },
+    {
+      "key": "geid_241_15",
+      "source": "src\\components\\ResultsTable\\ResultsTable.jsx",
+      "target": "src\\components\\ResultsTable\\ResultsTable.jsx::ResultsTable",
+      "attributes": {
+        "relation": "contains"
+      }
+    },
+    {
+      "key": "geid_241_16",
+      "source": "src\\components\\QueryOutput\\QueryOutput.jsx",
+      "target": "src\\components\\QueryOutput\\QueryOutput.jsx::highlightSQL",
+      "attributes": {
+        "relation": "contains"
+      }
+    },
+    {
+      "key": "geid_241_17",
+      "source": "src\\components\\QueryOutput\\QueryOutput.jsx",
+      "target": "src\\components\\QueryOutput\\QueryOutput.jsx::escapeHtml",
+      "attributes": {
+        "relation": "contains"
+      }
+    },
+    {
+      "key": "geid_241_18",
+      "source": "src\\components\\QueryOutput\\QueryOutput.jsx",
+      "target": "src\\components\\QueryOutput\\QueryOutput.jsx::QueryOutput",
+      "attributes": {
+        "relation": "contains"
+      }
+    },
+    {
+      "key": "geid_241_19",
+      "source": "src\\components\\QueryOutput\\QueryOutput.jsx",
+      "target": "src\\components\\QueryOutput\\QueryOutput.jsx::handleCopy",
+      "attributes": {
+        "relation": "contains"
+      }
+    },
+    {
+      "key": "geid_241_20",
+      "source": "src\\components\\SchemaManager\\SchemaManager.jsx",
+      "target": "src\\components\\SchemaManager\\SchemaManager.jsx::SchemaManager",
+      "attributes": {
+        "relation": "contains"
+      }
+    },
+    {
+      "key": "geid_241_21",
+      "source": "src\\components\\SchemaManager\\SchemaManager.jsx",
+      "target": "src\\components\\SchemaManager\\SchemaManager.jsx::resetCreateDb",
+      "attributes": {
+        "relation": "contains"
+      }
+    },
+    {
+      "key": "geid_241_22",
+      "source": "src\\components\\SchemaManager\\SchemaManager.jsx",
+      "target": "src\\components\\SchemaManager\\SchemaManager.jsx::resetCreateTable",
+      "attributes": {
+        "relation": "contains"
+      }
+    },
+    {
+      "key": "geid_241_23",
+      "source": "src\\components\\SchemaManager\\SchemaManager.jsx",
+      "target": "src\\components\\SchemaManager\\SchemaManager.jsx::handleCreateDb",
+      "attributes": {
+        "relation": "contains"
+      }
+    },
+    {
+      "key": "geid_241_24",
+      "source": "src\\components\\SchemaManager\\SchemaManager.jsx",
+      "target": "src\\components\\SchemaManager\\SchemaManager.jsx::handleCreateTable",
+      "attributes": {
+        "relation": "contains"
+      }
+    },
+    {
+      "key": "geid_241_25",
+      "source": "src\\components\\SchemaManager\\SchemaManager.jsx",
+      "target": "src\\components\\SchemaManager\\SchemaManager.jsx::addColumn",
+      "attributes": {
+        "relation": "contains"
+      }
+    },
+    {
+      "key": "geid_241_26",
+      "source": "src\\components\\SchemaManager\\SchemaManager.jsx",
+      "target": "src\\components\\SchemaManager\\SchemaManager.jsx::updateColumn",
+      "attributes": {
+        "relation": "contains"
+      }
+    },
+    {
+      "key": "geid_241_27",
+      "source": "src\\components\\SchemaManager\\SchemaManager.jsx",
+      "target": "src\\components\\SchemaManager\\SchemaManager.jsx::removeColumn",
+      "attributes": {
+        "relation": "contains"
+      }
+    },
+    {
+      "key": "geid_241_28",
+      "source": "src\\components\\SchemaManager\\SchemaManager.jsx",
+      "target": "src\\components\\SchemaManager\\SchemaManager.jsx::openAddData",
+      "attributes": {
+        "relation": "contains"
+      }
+    },
+    {
+      "key": "geid_241_29",
+      "source": "src\\components\\SchemaManager\\SchemaManager.jsx",
+      "target": "src\\components\\SchemaManager\\SchemaManager.jsx::handleSaveMockData",
+      "attributes": {
+        "relation": "contains"
+      }
+    },
+    {
+      "key": "geid_241_30",
+      "source": "src\\components\\SchemaManager\\SchemaManager.jsx",
+      "target": "src\\components\\SchemaManager\\SchemaManager.jsx::addMockRow",
+      "attributes": {
+        "relation": "contains"
+      }
+    },
+    {
+      "key": "geid_241_31",
+      "source": "src\\components\\FilterPanel\\FilterPanel.jsx",
+      "target": "src\\components\\FilterPanel\\FilterPanel.jsx::FilterPanel",
+      "attributes": {
+        "relation": "contains"
+      }
+    },
+    {
+      "key": "geid_241_32",
+      "source": "src\\components\\FilterPanel\\FilterPanel.jsx",
+      "target": "src\\components\\FilterPanel\\FilterPanel.jsx::getColumnsForTable",
+      "attributes": {
+        "relation": "contains"
+      }
+    },
+    {
+      "key": "geid_241_33",
+      "source": "src\\components\\FilterPanel\\FilterPanel.jsx",
+      "target": "src\\components\\FilterPanel\\FilterPanel.jsx::isGroupByActive",
+      "attributes": {
+        "relation": "contains"
+      }
+    },
+    {
+      "key": "geid_241_34",
+      "source": "src\\components\\Sidebar\\Sidebar.jsx",
+      "target": "src\\components\\Sidebar\\Sidebar.jsx::Sidebar",
+      "attributes": {
+        "relation": "contains"
+      }
+    },
+    {
+      "key": "geid_241_35",
+      "source": "src\\components\\Sidebar\\Sidebar.jsx",
+      "target": "src\\components\\Sidebar\\Sidebar.jsx::onDragStart",
+      "attributes": {
+        "relation": "contains"
+      }
+    },
+    {
+      "key": "geid_241_36",
+      "source": "src\\components\\Sidebar\\Sidebar.jsx",
+      "target": "src\\components\\Sidebar\\Sidebar.jsx::handleDoubleClick",
+      "attributes": {
+        "relation": "contains"
+      }
+    },
+    {
+      "key": "geid_241_37",
+      "source": "eslint.config.js",
+      "target": "@eslint/js",
+      "attributes": {
+        "relationship": "imports"
+      }
+    },
+    {
+      "key": "geid_241_38",
+      "source": "eslint.config.js",
+      "target": "globals",
+      "attributes": {
+        "relationship": "imports"
+      }
+    },
+    {
+      "key": "geid_241_39",
+      "source": "eslint.config.js",
+      "target": "eslint-plugin-react-hooks",
+      "attributes": {
+        "relationship": "imports"
+      }
+    },
+    {
+      "key": "geid_241_40",
+      "source": "eslint.config.js",
+      "target": "eslint-plugin-react-refresh",
+      "attributes": {
+        "relationship": "imports"
+      }
+    },
+    {
+      "key": "geid_241_41",
+      "source": "eslint.config.js",
+      "target": "eslint/config",
+      "attributes": {
+        "relationship": "imports"
+      }
+    },
+    {
+      "key": "geid_241_42",
+      "source": "index.html",
+      "target": "/src/main.jsx",
+      "attributes": {
+        "relationship": "imports"
+      }
+    },
+    {
+      "key": "geid_241_43",
+      "source": "vite.config.js",
+      "target": "vite",
+      "attributes": {
+        "relationship": "imports"
+      }
+    },
+    {
+      "key": "geid_241_44",
+      "source": "vite.config.js",
+      "target": "@vitejs/plugin-react",
+      "attributes": {
+        "relationship": "imports"
+      }
+    },
+    {
+      "key": "geid_241_45",
+      "source": "vite.config.js",
+      "target": "@tailwindcss/vite",
+      "attributes": {
+        "relationship": "imports"
+      }
+    },
+    {
+      "key": "geid_241_46",
+      "source": "src\\App.jsx",
+      "target": "react",
+      "attributes": {
+        "relationship": "imports"
+      }
+    },
+    {
+      "key": "geid_241_47",
+      "source": "src\\App.jsx",
+      "target": "framer-motion",
+      "attributes": {
+        "relationship": "imports"
+      }
+    },
+    {
+      "key": "geid_241_48",
+      "source": "src\\index.css",
+      "target": "tailwindcss",
+      "attributes": {
+        "relationship": "imports"
+      }
+    },
+    {
+      "key": "geid_241_49",
+      "source": "src\\index.css",
+      "target": "@xyflow/react/dist/style.css",
+      "attributes": {
+        "relationship": "imports"
+      }
+    },
+    {
+      "key": "geid_241_50",
+      "source": "src\\main.jsx",
+      "target": "react",
+      "attributes": {
+        "relationship": "imports"
+      }
+    },
+    {
+      "key": "geid_241_51",
+      "source": "src\\main.jsx",
+      "target": "react-dom/client",
+      "attributes": {
+        "relationship": "imports"
+      }
+    },
+    {
+      "key": "geid_241_52",
+      "source": "src\\main.jsx",
+      "target": "src\\index.css",
+      "attributes": {
+        "relationship": "imports"
+      }
+    },
+    {
+      "key": "geid_241_53",
+      "source": "src\\main.jsx",
+      "target": "src\\App.jsx",
+      "attributes": {
+        "relationship": "imports"
+      }
+    },
+    {
+      "key": "geid_241_54",
+      "source": "src\\store\\queryStore.js",
+      "target": "zustand",
+      "attributes": {
+        "relationship": "imports"
+      }
+    },
+    {
+      "key": "geid_241_55",
+      "source": "src\\store\\queryStore.js",
+      "target": "@xyflow/react",
+      "attributes": {
+        "relationship": "imports"
+      }
+    },
+    {
+      "key": "geid_241_56",
+      "source": "src\\components\\Canvas\\Canvas.jsx",
+      "target": "react",
+      "attributes": {
+        "relationship": "imports"
+      }
+    },
+    {
+      "key": "geid_241_57",
+      "source": "src\\components\\Canvas\\Canvas.jsx",
+      "target": "@xyflow/react",
+      "attributes": {
+        "relationship": "imports"
+      }
+    },
+    {
+      "key": "geid_241_58",
+      "source": "src\\components\\Edges\\JoinEdge.jsx",
+      "target": "react",
+      "attributes": {
+        "relationship": "imports"
+      }
+    },
+    {
+      "key": "geid_241_59",
+      "source": "src\\components\\Edges\\JoinEdge.jsx",
+      "target": "@xyflow/react",
+      "attributes": {
+        "relationship": "imports"
+      }
+    },
+    {
+      "key": "geid_241_60",
+      "source": "src\\components\\Edges\\JoinEdge.jsx",
+      "target": "framer-motion",
+      "attributes": {
+        "relationship": "imports"
+      }
+    },
+    {
+      "key": "geid_241_61",
+      "source": "src\\components\\ResultsTable\\ResultsTable.jsx",
+      "target": "react",
+      "attributes": {
+        "relationship": "imports"
+      }
+    },
+    {
+      "key": "geid_241_62",
+      "source": "src\\components\\ResultsTable\\ResultsTable.jsx",
+      "target": "framer-motion",
+      "attributes": {
+        "relationship": "imports"
+      }
+    },
+    {
+      "key": "geid_241_63",
+      "source": "src\\components\\QueryOutput\\QueryOutput.jsx",
+      "target": "react",
+      "attributes": {
+        "relationship": "imports"
+      }
+    },
+    {
+      "key": "geid_241_64",
+      "source": "src\\components\\QueryOutput\\QueryOutput.jsx",
+      "target": "framer-motion",
+      "attributes": {
+        "relationship": "imports"
+      }
+    },
+    {
+      "key": "geid_241_65",
+      "source": "src\\components\\SchemaManager\\SchemaManager.jsx",
+      "target": "react",
+      "attributes": {
+        "relationship": "imports"
+      }
+    },
+    {
+      "key": "geid_241_66",
+      "source": "src\\components\\SchemaManager\\SchemaManager.jsx",
+      "target": "framer-motion",
+      "attributes": {
+        "relationship": "imports"
+      }
+    },
+    {
+      "key": "geid_241_67",
+      "source": "src\\components\\FilterPanel\\FilterPanel.jsx",
+      "target": "react",
+      "attributes": {
+        "relationship": "imports"
+      }
+    },
+    {
+      "key": "geid_241_68",
+      "source": "src\\components\\FilterPanel\\FilterPanel.jsx",
+      "target": "framer-motion",
+      "attributes": {
+        "relationship": "imports"
+      }
+    },
+    {
+      "key": "geid_241_69",
+      "source": "src\\components\\Sidebar\\Sidebar.jsx",
+      "target": "react",
+      "attributes": {
+        "relationship": "imports"
+      }
+    },
+    {
+      "key": "geid_241_70",
+      "source": "src\\components\\Sidebar\\Sidebar.jsx",
+      "target": "framer-motion",
+      "attributes": {
+        "relationship": "imports"
+      }
+    },
+    {
+      "key": "geid_241_71",
+      "source": "src\\components\\Nodes\\TableNode.jsx",
+      "target": "react",
+      "attributes": {
+        "relationship": "imports"
+      }
+    },
+    {
+      "key": "geid_241_72",
+      "source": "src\\components\\Nodes\\TableNode.jsx",
+      "target": "@xyflow/react",
+      "attributes": {
+        "relationship": "imports"
+      }
+    },
+    {
+      "key": "geid_241_73",
+      "source": "src\\components\\Nodes\\TableNode.jsx",
+      "target": "framer-motion",
+      "attributes": {
+        "relationship": "imports"
+      }
+    }
+  ]
+}
