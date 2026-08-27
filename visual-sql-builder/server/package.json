@@ -1,0 +1,25 @@
+﻿{
+  "name": "visual-sql-builder-server",
+  "version": "1.0.0",
+  "description": "Backend API for Visual SQL Builder",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js",
+    "seed": "node src/seed/seedSchemas.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.6",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.9.4",
+    "mysql2": "^3.24.2",
+    "pg": "^8.23.0"
+  }
+}
